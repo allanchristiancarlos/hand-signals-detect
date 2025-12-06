@@ -1,0 +1,16 @@
+{
+  "name": "Hand Signals TensorFlow Dev",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "settings": {
+    "python.defaultInterpreterPath": "/usr/local/bin/python",
+    "terminal.integrated.defaultProfile.linux": "bash"
+  },
+  "extensions": [
+    "ms-python.python",
+    "ms-toolsai.jupyter"
+  ],
+  "remoteUser": "root",
+  "postCreateCommand": "pip install -r requirements.txt"
+}
